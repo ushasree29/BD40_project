@@ -143,4 +143,4 @@ Repository URL: [https://github.com/ushasree29/BD40_project](https://github.com/
 
 Project commit SHA: [f771c143af7f8910687d24d8077ee7c8bfc41208](https://github.com/ushasree29/BD40_project/commit/f771c143af7f8910687d24d8077ee7c8bfc41208)
 
-Visibility: Private repository under `ushasree29` (`main` branch).
+Visibility: Public repository under `ushasree29` (`main` branch).
