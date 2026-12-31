@@ -1,6 +1,6 @@
 # Reducing Lineage and Shuffle Overheads for Iterative GraphX Algorithms
 
-**Likitha T**
+**Likitha T (CH.SC.U4AIE24075) and D Usha Sree (CH.SC.U4AIE24013)**
 
 22AIE312 Big Data Case Study, BD-40 final report
 
@@ -136,3 +136,11 @@ Six fresh Spark processes ran 10 PageRank iterations, with two runs per mode and
 | Sketch | 3.64 | 9.69 | 21.41 | 134.05 |
 
 The sketch planner cut planning shuffle writes by 57% and total shuffle writes by 9% relative to exhaustive search. Its planning time was lower and its median total runtime was higher in this trial. Two repetitions show the transfer reduction on this input and leave the overall runtime effect uncertain. Reproduce the comparison with `bash scripts/evaluate.sh --advanced`. The run data and plots are in `results/advanced/`.
+
+## Repository
+
+Repository URL: [https://github.com/ushasree29/BD40_project](https://github.com/ushasree29/BD40_project)
+
+Project commit SHA: [f771c143af7f8910687d24d8077ee7c8bfc41208](https://github.com/ushasree29/BD40_project/commit/f771c143af7f8910687d24d8077ee7c8bfc41208)
+
+Visibility: Private repository under `ushasree29` (`main` branch).
