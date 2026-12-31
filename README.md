@@ -1,6 +1,6 @@
 # BD-40 — Reducing lineage and shuffle overheads for iterative GraphX algorithms
 
-This Scala and Spark GraphX project compares checkpoint and edge-partition policies on fixed-iteration PageRank, weakly connected components (WCC), and directed single-source shortest paths (SSSP). The final report is available in [Word](BD40_Final_Report.docx) and [Markdown](REPORT.md).
+This Scala and Spark GraphX project compares checkpoint and edge-partition policies on fixed-iteration PageRank, weakly connected components (WCC), and directed single-source shortest paths (SSSP). The final report is available in [Word](BD40_Final_Report.docx) and [Markdown](REPORT.md). The formatted Review 1 submission report is [BD-40-Review-1-Submission-References-Formatted.docx](BD-40-Review-1-Submission-References-Formatted.docx).
 
 ## Run locally
 
@@ -27,7 +27,7 @@ python scripts/run.py --out out/benchmark/results.csv
 python scripts/plot.py --input out/benchmark/results.csv
 ```
 
-Reproduce the experiment suites in the final report. This downloads the public New York edge list from [KONECT](https://konect.unamur.be/networks/dimacs9-NY/) on the first run and writes to `out/evaluation/`.
+Reproduce the experiment suites in the final report. This downloads the public New York edge list from [KONECT](https://konect.unamur.be/networks/dimacs9-NY/) on the first run (skipped if `data/dimacs9-NY/edges.tsv` is already present) and writes to `out/evaluation/` by default. Pass a custom directory as the first argument (or set `BD40_PYTHON` if your virtual environment is not activated).
 
 ```bash
 bash scripts/evaluate.sh
@@ -85,4 +85,4 @@ Size the cluster and partition count for each workload. Run the harness from a c
 - `results_partitions.csv` records candidate edge skew and vertex replication, with a `measurement` column for estimated and measured scores. `results.json` records the exact benchmark settings. Spark logs are stored next to the run CSV.
 - `summary.csv` reports successful-run medians and the success fraction across all attempts. `failures.csv` counts failure reasons. Charts use successful-run medians for timings and resource use.
 
-The benchmark exits with an error if any attempt fails. Use `--allow-failures` for deliberate failure experiments. Different successful-mode outputs always cause an error. The CSVs and charts originally supplied at the top level of `results/` are prior runs.
+The benchmark exits with an error if any attempt fails. Use `--allow-failures` for deliberate failure experiments. Different successful-mode outputs always cause an error. Pre-generated report suites are stored in `results/grid/`, `results/rmat/`, `results/ny/`, `results/ny_skewed/`, `results/stress_test/`, `results/advanced/`, and `results/advanced_smoke/`. The CSVs and charts originally supplied at the top level of `results/` are prior runs.
