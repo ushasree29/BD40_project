@@ -1,0 +1,32 @@
+{
+  "inputs": [
+    "data/dimacs9-NY/skewed"
+  ],
+  "algos": [
+    "pagerank"
+  ],
+  "modes": [
+    "baseline",
+    "rebalance",
+    "sketch"
+  ],
+  "repeats": 2,
+  "iters": 10,
+  "max_iters": 500,
+  "parts": 4,
+  "master": "local[4]",
+  "memory": "2g",
+  "executor_memory": null,
+  "timeout": 1800,
+  "ckdir": null,
+  "fixed_interval": 5,
+  "min_gap": 3,
+  "max_depth": 15,
+  "budget": 0.2,
+  "min_gain": 0.05,
+  "source": null,
+  "out": "/mnt/d/BD40_project/results/advanced/results.csv",
+  "allow_failures": false,
+  "local": true,
+  "spark_version": "3.5.8"
+}

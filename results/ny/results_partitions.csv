@@ -1,0 +1,17 @@
+input,algo,mode,repeat,strategy,skew,replication
+data/dimacs9-NY/edges.tsv,pagerank,rebalance,1,original,1.1182084645938912,1.0372655534791524
+data/dimacs9-NY/edges.tsv,pagerank,rebalance,1,EdgePartition2D,1.213121490206821,2.55720532937892
+data/dimacs9-NY/edges.tsv,pagerank,rebalance,1,RandomVertexCut,1.0013915901931243,3.0344737578779326
+data/dimacs9-NY/edges.tsv,pagerank,rebalance,1,EdgePartition1D,1.0013422818791946,2.8361654800904876
+data/dimacs9-NY/edges.tsv,pagerank,full,1,original,1.1182084645938912,1.0372655534791524
+data/dimacs9-NY/edges.tsv,pagerank,full,1,EdgePartition2D,1.213121490206821,2.55720532937892
+data/dimacs9-NY/edges.tsv,pagerank,full,1,RandomVertexCut,1.0013915901931243,3.0344737578779326
+data/dimacs9-NY/edges.tsv,pagerank,full,1,EdgePartition1D,1.0013422818791946,2.8361654800904876
+data/dimacs9-NY/edges.tsv,pagerank,rebalance,2,original,1.1182084645938912,1.0372655534791524
+data/dimacs9-NY/edges.tsv,pagerank,rebalance,2,EdgePartition2D,1.213121490206821,2.55720532937892
+data/dimacs9-NY/edges.tsv,pagerank,rebalance,2,RandomVertexCut,1.0013915901931243,3.0344737578779326
+data/dimacs9-NY/edges.tsv,pagerank,rebalance,2,EdgePartition1D,1.0013422818791946,2.8361654800904876
+data/dimacs9-NY/edges.tsv,pagerank,full,2,original,1.1182084645938912,1.0372655534791524
+data/dimacs9-NY/edges.tsv,pagerank,full,2,EdgePartition2D,1.213121490206821,2.55720532937892
+data/dimacs9-NY/edges.tsv,pagerank,full,2,RandomVertexCut,1.0013915901931243,3.0344737578779326
+data/dimacs9-NY/edges.tsv,pagerank,full,2,EdgePartition1D,1.0013422818791946,2.8361654800904876

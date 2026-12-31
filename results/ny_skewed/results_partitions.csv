@@ -1,0 +1,9 @@
+input,algo,mode,repeat,strategy,skew,replication
+data/dimacs9-NY/skewed,pagerank,rebalance,1,original,3.4,1.0327336142782566
+data/dimacs9-NY/skewed,pagerank,rebalance,1,EdgePartition2D,1.213121490206821,2.55720532937892
+data/dimacs9-NY/skewed,pagerank,rebalance,1,RandomVertexCut,1.0013915901931243,3.0344737578779326
+data/dimacs9-NY/skewed,pagerank,rebalance,1,EdgePartition1D,1.0013422818791946,2.8361654800904876
+data/dimacs9-NY/skewed,pagerank,rebalance,2,original,3.4,1.0327336142782566
+data/dimacs9-NY/skewed,pagerank,rebalance,2,EdgePartition2D,1.213121490206821,2.55720532937892
+data/dimacs9-NY/skewed,pagerank,rebalance,2,RandomVertexCut,1.0013915901931243,3.0344737578779326
+data/dimacs9-NY/skewed,pagerank,rebalance,2,EdgePartition1D,1.0013422818791946,2.8361654800904876

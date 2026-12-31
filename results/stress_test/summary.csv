@@ -1,0 +1,3 @@
+input,algo,mode,attempts,succeeded,success,total_s,wall_s,mean_iter_s,peak_heap_mb,shuffle_mb,shuffle_read_mb,max_lineage_age,checkpoints,setup_s,iterations
+grid:80,cc,adaptive,1,1,1.0,21.220385458,25.226,0.1131283601761006,184.99951934814453,8.602738380432129,8.632506370544434,14.0,13.0,2.443397296,159.0
+grid:80,cc,baseline,1,0,0.0,,,,,,,,,,

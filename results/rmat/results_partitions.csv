@@ -1,0 +1,17 @@
+input,algo,mode,repeat,strategy,skew,replication
+rmat:2048:16000,pagerank,rebalance,1,original,1.0,3.625
+rmat:2048:16000,pagerank,rebalance,1,EdgePartition2D,1.79075,2.6240234375
+rmat:2048:16000,pagerank,rebalance,1,RandomVertexCut,1.0045,3.61865234375
+rmat:2048:16000,pagerank,rebalance,1,EdgePartition1D,1.431,2.875
+rmat:2048:16000,pagerank,full,1,original,1.0,3.625
+rmat:2048:16000,pagerank,full,1,EdgePartition2D,1.79075,2.6240234375
+rmat:2048:16000,pagerank,full,1,RandomVertexCut,1.0045,3.61865234375
+rmat:2048:16000,pagerank,full,1,EdgePartition1D,1.431,2.875
+rmat:2048:16000,pagerank,rebalance,2,original,1.0,3.625
+rmat:2048:16000,pagerank,rebalance,2,EdgePartition2D,1.79075,2.6240234375
+rmat:2048:16000,pagerank,rebalance,2,RandomVertexCut,1.0045,3.61865234375
+rmat:2048:16000,pagerank,rebalance,2,EdgePartition1D,1.431,2.875
+rmat:2048:16000,pagerank,full,2,original,1.0,3.625
+rmat:2048:16000,pagerank,full,2,EdgePartition2D,1.79075,2.6240234375
+rmat:2048:16000,pagerank,full,2,RandomVertexCut,1.0045,3.61865234375
+rmat:2048:16000,pagerank,full,2,EdgePartition1D,1.431,2.875

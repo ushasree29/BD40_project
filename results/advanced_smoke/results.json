@@ -1,0 +1,33 @@
+{
+  "inputs": [
+    "grid:5"
+  ],
+  "algos": [
+    "pagerank",
+    "cc",
+    "sssp"
+  ],
+  "modes": [
+    "baseline",
+    "sketch-full"
+  ],
+  "repeats": 1,
+  "iters": 8,
+  "max_iters": 500,
+  "parts": 2,
+  "master": "local[2]",
+  "memory": "2g",
+  "executor_memory": null,
+  "timeout": 1800,
+  "ckdir": null,
+  "fixed_interval": 5,
+  "min_gap": 3,
+  "max_depth": 15,
+  "budget": 0.2,
+  "min_gain": 0.05,
+  "source": null,
+  "out": "/mnt/d/BD40_project/results/advanced_smoke/results.csv",
+  "allow_failures": false,
+  "local": true,
+  "spark_version": "3.5.8"
+}

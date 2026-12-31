@@ -1,0 +1,13 @@
+input,algo,mode,repeat,strategy,skew,replication,measurement
+grid:5,pagerank,sketch-full,1,original,1.1,1.2,estimated
+grid:5,pagerank,sketch-full,1,EdgePartition2D,1.0,2.0,estimated
+grid:5,pagerank,sketch-full,1,RandomVertexCut,1.025,2.0,estimated
+grid:5,pagerank,sketch-full,1,EdgePartition1D,1.0,2.0,estimated
+grid:5,cc,sketch-full,1,original,1.1,1.2,estimated
+grid:5,cc,sketch-full,1,EdgePartition2D,1.0,2.0,estimated
+grid:5,cc,sketch-full,1,RandomVertexCut,1.025,2.0,estimated
+grid:5,cc,sketch-full,1,EdgePartition1D,1.0,2.0,estimated
+grid:5,sssp,sketch-full,1,original,1.1,1.2,estimated
+grid:5,sssp,sketch-full,1,EdgePartition2D,1.0,2.0,estimated
+grid:5,sssp,sketch-full,1,RandomVertexCut,1.025,2.0,estimated
+grid:5,sssp,sketch-full,1,EdgePartition1D,1.0,2.0,estimated
